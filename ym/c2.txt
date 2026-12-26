@@ -68,3 +68,8 @@
 〖强制停用〗否〖/强制停用〗
 《最低停用Code》-1《/最低停用Code》
 【/抓包】
+
+〖YmSig〗
+MEUCIBzmI4cKY2K7bCl5X3w5KMLWlY29FQhHwiykjkFgfK8JAiEA7VD9hFgZnkpLKW74z+8FKMQQ
+YLGPkcAQjor8AkfgOoA=
+〖/YmSig〗
